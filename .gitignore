@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+data/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.npy
+
+.vscode/
+.idea/
+
+.DS_Store
